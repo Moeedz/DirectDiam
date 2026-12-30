@@ -24,19 +24,34 @@
             "text": "",
             "heading_tag": "h2"
           }
+        },
+        "richtext_F4YVhm": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p><a href=\"/collections\" title=\"/collections\">Shop collection</a></p>"
+          }
         }
       },
       "block_order": [
         "play_WXXpGk",
-        "heading_KW69wP"
+        "heading_KW69wP",
+        "richtext_F4YVhm"
+      ],
+      "custom_css": [
+        "h2 {font-size: 32px;}",
+        "video {object-fit: cover; object-position: center center; }",
+        "a[href=\"/collections\"] {display: inline-block; padding: 14px 32px; border: 1px solid #c9a45c; border-radius: 999px; color: #ffffff; background: rgba(0,0,0,0.45); text-decoration: none; letter-spacing: 0.08em; }",
+        "@media (max-width: 749px) {video {object-position: center center; } a[href=\"/collections\"] {padding: 12px 24px; } }"
       ],
       "name": "t:sections.video.presets.video.name",
       "settings": {
         "autoplay": true,
         "show_controls": false,
         "video_size": "md",
-        "video": "shopify://files/videos/Natural_Colored_Diamonds_Video_Generation.mp4",
-        "external_video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video": "shopify://files/videos/directdiam-banner-v7.mp4",
+        "mobile_video": "shopify://files/videos/directdiam-banner-v7.mp4",
+        "external_video_url": "",
+        "poster": "shopify://shop_images/fancy_colored_diamonds.jpg",
         "text_color": "#ffffff"
       }
     },
