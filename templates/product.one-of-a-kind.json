@@ -74,7 +74,7 @@
         "button_R77FzA": {
           "type": "button",
           "settings": {
-            "link": "",
+            "link": "shopify://pages/contact",
             "text": "Price on request — contact us",
             "stretch": false,
             "background": "",
