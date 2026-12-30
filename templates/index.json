@@ -453,6 +453,7 @@
         },
         "collection_tYGURd": {
           "type": "collection",
+          "disabled": true,
           "settings": {
             "color_scheme": "scheme-1",
             "collection": "",
