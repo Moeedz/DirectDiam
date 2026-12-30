@@ -27,24 +27,32 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
+        "message_DpEKpz": {
+          "type": "message",
+          "settings": {
+            "text": "<a href=\"/pages/return-exchange\" title=\"/pages/return-exchange\">✓ 30 DAYS RETURN GUARANTEED</a>"
+          }
+        },
         "message_cxe74X": {
           "type": "message",
+          "disabled": true,
           "settings": {
             "text": "FREE SHIPPING ORDER NOW"
           }
         },
         "message_DTKxkK": {
           "type": "message",
+          "disabled": true,
           "settings": {
             "text": "NEW COLLECTION IS LIVE"
           }
         }
       },
       "block_order": [
+        "message_DpEKpz",
         "message_cxe74X",
         "message_DTKxkK"
       ],
-      "disabled": true,
       "settings": {
         "color_scheme": "scheme-83c8f934-b06b-498f-9443-09bcaf9992d7",
         "enable_sticky": true,
