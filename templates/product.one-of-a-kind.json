@@ -61,6 +61,7 @@
         },
         "buy_buttons": {
           "type": "buy_buttons",
+          "disabled": true,
           "settings": {
             "show_payment_button": false,
             "show_gift_card_recipient": true,
@@ -68,6 +69,16 @@
             "atc_button_text_color": "#ffffff",
             "payment_button_background": "#c9a236",
             "payment_button_text_color": "#ffffff"
+          }
+        },
+        "button_R77FzA": {
+          "type": "button",
+          "settings": {
+            "link": "",
+            "text": "Price on request — contact us",
+            "stretch": false,
+            "background": "",
+            "text_color": ""
           }
         },
         "accordion_grFqeR": {
@@ -113,6 +124,7 @@
         "variant_picker",
         "quantity_selector",
         "buy_buttons",
+        "button_R77FzA",
         "accordion_grFqeR",
         "accordion_zyngFG",
         "liquid_BeU7cf",
@@ -122,7 +134,7 @@
         "color_scheme": "scheme-312794de-9b4c-482f-a3df-b0a3d2e1e474",
         "container_size": "lg",
         "product_info_size": 40,
-        "show_sticky_add_to_cart": true,
+        "show_sticky_add_to_cart": false,
         "center_basic_info": false,
         "desktop_media_layout": "grid_2x",
         "desktop_media_grid_gap": 30,
