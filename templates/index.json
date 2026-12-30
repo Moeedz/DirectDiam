@@ -39,17 +39,17 @@
       ],
       "custom_css": [
         "h2 {font-size: 32px;}",
-        "video {object-fit: cover; object-position: center center; }",
-        "a[href=\"/collections\"] {display: inline-block; padding: 14px 32px; border: 1px solid #c9a45c; border-radius: 999px; color: #ffffff; background: rgba(0,0,0,0.45); text-decoration: none; letter-spacing: 0.08em; }",
-        "@media (max-width: 749px) {video {object-position: center center; } a[href=\"/collections\"] {padding: 12px 24px; } }"
+        "video {object-fit: cover; object-position: center center;}",
+        "a[href=\"/collections\"] {display: inline-block; padding: 14px 32px; border: 1px solid #c9a45c; border-radius: 999px; color: #ffffff; background: rgba(0, 0, 0, 0.45); text-decoration: none; letter-spacing: 0.08em;}",
+        "@media (max-width: 749px) {video {object-position: center center; } a[href=\"/collections\"] {padding: 12px 24px; }}"
       ],
       "name": "t:sections.video.presets.video.name",
       "settings": {
         "autoplay": true,
         "show_controls": false,
         "video_size": "md",
-        "video": "shopify://files/videos/directdiam-banner-v7.mp4",
-        "mobile_video": "shopify://files/videos/directdiam-banner-v7.mp4",
+        "video": "shopify://files/videos/directdiam-banner-v8.mp4",
+        "mobile_video": "shopify://files/videos/directdiam-banner-v8.mp4",
         "external_video_url": "",
         "poster": "shopify://shop_images/fancy_colored_diamonds.jpg",
         "text_color": "#ffffff"
