@@ -208,6 +208,7 @@
         }
       },
       "block_order": [
+        "question_MiEEBA",
         "category",
         "question-1",
         "question_pWtTdt",
@@ -231,10 +232,9 @@
         "category_RJ3Ce3",
         "question_kjE6Wa",
         "question_iLLR6h",
-        "category_xbkf3h",
         "question_YiKkKi",
         "question_L7bdaJ",
-        "question_MiEEBA"
+        "category_xbkf3h"
       ],
       "settings": {
         "color_scheme": "",
