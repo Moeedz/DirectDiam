@@ -12,6 +12,21 @@
     "faq": {
       "type": "faq",
       "blocks": {
+        "category_xbkf3h": {
+          "type": "category",
+          "settings": {
+            "title": "RETURNS",
+            "icon": "none",
+            "icon_width": 16
+          }
+        },
+        "question_MiEEBA": {
+          "type": "question",
+          "settings": {
+            "question": "<strong>Can I return my purchase within 30 days for any reason?</strong>",
+            "answer": "<p>Yes — 30 DAYS RETURN GUARANTEED. You may return your purchase within 30 days for any reason. See full details on our <a href=\"/pages/return-exchange\" title=\"/pages/return-exchange\">Return & Exchange page.</a> Return shipping is always paid by the customer, regardless of the order value; there is no free-return threshold.</p>"
+          }
+        },
         "category": {
           "type": "category",
           "settings": {
@@ -145,7 +160,7 @@
           "type": "question",
           "settings": {
             "question": "<strong>How long does delivery take?</strong>",
-            "answer": "<p>For in-stock items, shipping usually takes <strong>3–5 business days</strong>. Custom or made-to-order pieces may take <strong>2–3 weeks</strong> to complete before shipping.</p>"
+            "answer": "<p>Standard shipping is free on all orders. In-stock orders are processed within 2 business days, and delivery then typically takes 3–5 business days. Custom, made-to-order and One of a Kind pieces generally take 7–21 business days to manufacture before shipping.</p>"
           }
         },
         "question_EAJii3": {
@@ -177,14 +192,6 @@
             "answer": "<p>We accept all major credit and debit cards, <strong>PayPal</strong>, <strong>Shop Pay</strong>, and other secure payment gateways supported by Shopify.</p>"
           }
         },
-        "category_xbkf3h": {
-          "type": "category",
-          "settings": {
-            "title": "RETURNS",
-            "icon": "none",
-            "icon_width": 16
-          }
-        },
         "question_YiKkKi": {
           "type": "question",
           "settings": {
@@ -197,13 +204,6 @@
           "settings": {
             "question": "<strong>Can I pay in installments?</strong>",
             "answer": "<p>If available in your region, you can select <strong>Shop Pay Installments</strong> or similar options at checkout for flexible payment.</p>"
-          }
-        },
-        "question_MiEEBA": {
-          "type": "question",
-          "settings": {
-            "question": "<strong>Can I return my purchase within 30 days for any reason?</strong>",
-            "answer": "<p>Yes — 30 DAYS RETURN GUARANTEED. You may return your purchase within 30 days for any reason. See full details on our <a href=\"/pages/return-exchange\" title=\"/pages/return-exchange\">Return & Exchange page.</a></p>"
           }
         }
       },

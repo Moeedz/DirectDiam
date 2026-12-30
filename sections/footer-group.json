@@ -44,7 +44,7 @@
             "title": "Newsletter",
             "content": "<p>Sign up to our newsletter to receive exclusive offers.</p>",
             "button_background": "#1c1c1c",
-            "button_text_color": "#f8f8f8ff"
+            "button_text_color": "#f8f8f8"
           }
         }
       },
@@ -53,6 +53,9 @@
         "links_h6w3rG",
         "links_FtiaCW",
         "newsletter_hVfAr6"
+      ],
+      "custom_css": [
+        ".footer__copyright a[href*=\"shopify.com\"] {display: none !important; }"
       ],
       "settings": {
         "color_scheme": "scheme-3",
