@@ -38,7 +38,7 @@ Supported variables
   endcase
 -%}
 
-<price-list class="price-list {% if context == 'product' %}price-list--product{% endif %}">
+<price-list class="price-list {% if context == 'product' %}price-list--product{% endif %}">{%- assign por_handles = 'white-gold-marquise-cut-aquamarine-diamond-halo-ring,pink-radiance-diamond-ring-a-masterpiece-of-luxury-elegance,luxury-triple-ruby-diamond-halo-ring,elegant-aqua-radiance-halo-ring,elegant-pear-cut-blue-sapphire-ring-with-diamond' | split: ',' -%}{%- if product and context != 'line_item' and por_handles contains product.handle -%}<span class="price-on-request">Price on request</span>{%- else -%}
   {%- if variant != blank -%}
     {%- comment -%}
     --------------------------------------------------------------------------------------------------------------------
@@ -179,4 +179,4 @@ Supported variables
       </unit-price>
     {%- endif -%}
   {%- endunless -%}
-</price-list>
+{%- endif -%}</price-list>
