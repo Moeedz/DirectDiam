@@ -14,6 +14,14 @@
     "footer": {
       "type": "footer",
       "blocks": {
+        "text_QYf4Y9": {
+          "type": "text",
+          "settings": {
+            "title": "CONTACT",
+            "content": "<p>sales@directdiam.com+1 347-379-9491Jabotinsky 1, Ramat Gan, Israel580 Fifth Avenue, New York, NY</p>",
+            "enable_follow_on_shop": false
+          }
+        },
         "image_qzweQD": {
           "type": "image",
           "settings": {
@@ -49,13 +57,14 @@
         }
       },
       "block_order": [
+        "text_QYf4Y9",
         "image_qzweQD",
         "links_h6w3rG",
         "links_FtiaCW",
         "newsletter_hVfAr6"
       ],
       "custom_css": [
-        ".footer__copyright a[href*=\"shopify.com\"] {display: none !important; }"
+        ".footer__copyright a[href*=\"shopify.com\"] {display: none !important;}"
       ],
       "settings": {
         "color_scheme": "scheme-3",
