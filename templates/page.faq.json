@@ -177,6 +177,14 @@
             "answer": "<p>We accept all major credit and debit cards, <strong>PayPal</strong>, <strong>Shop Pay</strong>, and other secure payment gateways supported by Shopify.</p>"
           }
         },
+        "category_xbkf3h": {
+          "type": "category",
+          "settings": {
+            "title": "RETURNS",
+            "icon": "none",
+            "icon_width": 16
+          }
+        },
         "question_YiKkKi": {
           "type": "question",
           "settings": {
@@ -191,18 +199,10 @@
             "answer": "<p>If available in your region, you can select <strong>Shop Pay Installments</strong> or similar options at checkout for flexible payment.</p>"
           }
         },
-        "category_xbkf3h": {
-          "type": "category",
-          "settings": {
-            "title": "RETURNS",
-            "icon": "none",
-            "icon_width": 16
-          }
-        },
         "question_MiEEBA": {
           "type": "question",
           "settings": {
-            "question": "Can I return my purchase within 30 days for any reason?",
+            "question": "<strong>Can I return my purchase within 30 days for any reason?</strong>",
             "answer": "<p>Yes — 30 DAYS RETURN GUARANTEED. You may return your purchase within 30 days for any reason. See full details on our <a href=\"/pages/return-exchange\" title=\"/pages/return-exchange\">Return & Exchange page.</a></p>"
           }
         }
@@ -231,9 +231,9 @@
         "category_RJ3Ce3",
         "question_kjE6Wa",
         "question_iLLR6h",
+        "category_xbkf3h",
         "question_YiKkKi",
         "question_L7bdaJ",
-        "category_xbkf3h",
         "question_MiEEBA"
       ],
       "settings": {
