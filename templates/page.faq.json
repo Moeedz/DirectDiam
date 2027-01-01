@@ -12,21 +12,6 @@
     "faq": {
       "type": "faq",
       "blocks": {
-        "category_xbkf3h": {
-          "type": "category",
-          "settings": {
-            "title": "RETURNS",
-            "icon": "none",
-            "icon_width": 16
-          }
-        },
-        "question_MiEEBA": {
-          "type": "question",
-          "settings": {
-            "question": "<strong>Can I return my purchase within 30 days for any reason?</strong>",
-            "answer": "<p>&lt;p&gt;Yes — 30 DAYS RETURN GUARANTEED. You may return your purchase within 30 days for any reason. See full details on our &lt;a href=\"/pages/return-exchange\" title=\"Return &amp; Exchange\"&gt;Return &amp; Exchange page&lt;/a&gt;. Return shipping is always paid by the customer, regardless of the order value; there is no free-return threshold. We charge no return fees and no restocking fees.&lt;/p&gt;</p>"
-          }
-        },
         "category": {
           "type": "category",
           "settings": {
@@ -39,14 +24,14 @@
           "type": "question",
           "settings": {
             "question": "<strong>What makes DirectDiam diamonds unique?</strong>",
-            "answer": "<p>DirectDiam specializes in fancy color and investment-grade diamonds, known for their brilliance, rarity, and ethical sourcing. Each piece is hand-selected and certified by leading gemological institutes for authenticity and quality.</p>"
+            "answer": "<p>DirectDiam specializes in natural fancy color diamonds, known for their brilliance, rarity, and ethical sourcing. Each stone is hand-selected by our own specialists and certified by leading gemological institutes for authenticity and quality.</p>"
           }
         },
         "question_pWtTdt": {
           "type": "question",
           "settings": {
-            "question": "<strong>Is DirectDiam Licensed Diamond Dealer</strong>",
-            "answer": "<p>Yes. We are Established on 1987 and running by second generation in family ,We also Diamonds Exchange Licensed members and WFDB -World Federation of Bourse members</p>"
+            "question": "<strong>Is DirectDiam a licensed diamond dealer?</strong>",
+            "answer": "<p>Yes. DirectDiam was established in 1987 and is run by the second generation of the family. We are members of the Israel Diamond Exchange and of the WFDB — the World Federation of Diamond Bourses.</p>"
           }
         },
         "question-2": {
@@ -60,14 +45,14 @@
           "type": "question",
           "settings": {
             "question": "<strong>Will I receive the GIA certificate with my diamonds and/or jewelry?</strong>",
-            "answer": "<p>Yes, all of our certified diamonds and jewelry will arrive with their certificates. </p><p>Luxury Jewelry will arrive with Third party reliable Gemological Lab with fancy certificate include appraisal and photo of the actual piece</p>"
+            "answer": "<p>Yes, all of our certified diamonds and jewelry will arrive with their certificates.</p><p>Luxury jewelry arrives with a certificate from a reliable third-party gemological laboratory, including an appraisal and a photo of the actual piece.</p>"
           }
         },
         "question_RydAjn": {
           "type": "question",
           "settings": {
             "question": "<strong>Do you have stones that don't appear online?</strong>",
-            "answer": "<p>Yes. We are constantly getting new diamonds every week since we are Fancy Diamonds Manufacturer however it takes a few days to photograph and upload them to our website.  Please feel free to ask us if you don't find what you're looking for online.</p>"
+            "answer": "<p>Yes. As fancy diamond manufacturers we receive new diamonds every week, and it can take a few days to photograph and upload them. If you don’t find what you’re looking for online, please ask us.</p>"
           }
         },
         "question-3": {
@@ -81,7 +66,7 @@
           "type": "question",
           "settings": {
             "question": "<strong>What are Conflict Diamonds, Blood Diamonds, and how can I be sure you don't sell them?</strong>",
-            "answer": "<p>Conflict diamonds, also known as “blood diamonds”, are sold by rebel and terrorist groups, primarily in central and West African nations.</p><p>We are at DirectDiam Fancy is a proud supporter of the Kimberley Process Certification Scheme (KPCS) and Have all the license to guarantees we only deal with 100% conflict-free diamonds.</p>"
+            "answer": "<p>Conflict diamonds, also known as “blood diamonds”, are stones sold by rebel groups to fund conflict, primarily in central and West Africa.</p><p>DirectDiam Fancy Diamonds is a proud supporter of the Kimberley Process Certification Scheme (KPCS), and we deal only in 100% conflict-free diamonds.</p>"
           }
         },
         "question_M3Cnap": {
@@ -192,6 +177,14 @@
             "answer": "<p>We accept all major credit and debit cards, <strong>PayPal</strong>, <strong>Shop Pay</strong>, and other secure payment gateways supported by Shopify.</p>"
           }
         },
+        "category_xbkf3h": {
+          "type": "category",
+          "settings": {
+            "title": "RETURNS",
+            "icon": "none",
+            "icon_width": 16
+          }
+        },
         "question_YiKkKi": {
           "type": "question",
           "settings": {
@@ -204,6 +197,70 @@
           "settings": {
             "question": "<strong>Can I pay in installments?</strong>",
             "answer": "<p>If available in your region, you can select <strong>Shop Pay Installments</strong> or similar options at checkout for flexible payment.</p>"
+          }
+        },
+        "question_MiEEBA": {
+          "type": "question",
+          "settings": {
+            "question": "<strong>Can I return my purchase within 30 days for any reason?</strong>",
+            "answer": "<p>Yes — 30 DAYS RETURN GUARANTEED. You may return your purchase within 30 days for any reason. See full details on our <a href=\"/pages/return-exchange\" title=\"/pages/return-exchange\">Return &amp; Exchange page.</a> Return shipping is always paid by the customer, regardless of the order value; there is no free-return threshold. We charge no return fees and no restocking fees.</p>"
+          }
+        },
+        "category_service": {
+          "type": "category",
+          "settings": {
+            "title": "WARRANTY, SERVICES & CARE",
+            "icon": "none",
+            "icon_width": 16
+          }
+        },
+        "question_warr": {
+          "type": "question",
+          "settings": {
+            "question": "<strong>Does my jewelry come with a warranty?</strong>",
+            "answer": "<p>Yes. Every piece of jewelry we make is covered by our <a href=\"/pages/lifetime-warranty\">Lifetime Warranty</a> against defects in materials and craftsmanship — including prongs, settings and clasps. If a covered defect is confirmed, we repair it free of charge. Accidental damage, loss and normal wear are not covered; see the warranty page for full details and how to make a claim.</p>"
+          }
+        },
+        "question_guar": {
+          "type": "question",
+          "settings": {
+            "question": "<strong>Are your diamonds guaranteed natural?</strong>",
+            "answer": "<p>Yes. Under our <a href=\"/pages/natural-diamond-guarantee\">Natural Diamond Guarantee</a>, every diamond we sell is 100% natural, earth-mined, untreated and not enhanced in any way, and conflict-free under the Kimberley Process. Each stone arrives with its original GIA certificate, and the certificate number matches the stone. If a diamond were ever found by a recognized laboratory to be other than as certified, we would refund the full purchase price.</p>"
+          }
+        },
+        "question_custom": {
+          "type": "question",
+          "settings": {
+            "question": "<strong>Can I order a custom piece, and how long does it take?</strong>",
+            "answer": "<p>Yes — custom work is what our atelier does every day. Choose a stone from our <a href=\"/collections/all\">Diamonds collection</a>, design the piece together with us, and we handcraft it in 7–21 business days before insured delivery. See our <a href=\"/pages/custom-jewelry\">Custom Jewelry</a> page for the full process. Once production of a custom piece has begun, the order cannot be cancelled.</p>"
+          }
+        },
+        "question_consult": {
+          "type": "question",
+          "settings": {
+            "question": "<strong>Can I see a diamond live before I buy it?</strong>",
+            "answer": "<p>Yes. Book a free <a href=\"/pages/book-a-consultation\">video consultation</a> and our diamond specialist will show you the stones you are considering live on camera, explain their GIA certificates and answer your questions — with no obligation to purchase. You can also message us on WhatsApp to arrange it.</p>"
+          }
+        },
+        "question_ringsize": {
+          "type": "question",
+          "settings": {
+            "question": "<strong>What ring size should I order?</strong>",
+            "answer": "<p>Our ready-made rings are listed in size 7.5 US. For a custom piece, we make the ring to your size — if you don’t know it, measure the inside diameter of a ring that fits well, or have a local jeweler size your finger, and tell us the US size when you order. If you are between sizes or unsure, ask us during a <a href=\"/pages/book-a-consultation\">consultation</a> and we will help you choose.</p>"
+          }
+        },
+        "question_care": {
+          "type": "question",
+          "settings": {
+            "question": "<strong>How do I care for and clean my diamond jewelry?</strong>",
+            "answer": "<p>Soak the piece in warm water with a drop of mild soap for 20–30 minutes, brush gently under the stone with a very soft brush, rinse and dry with a lint-free cloth. Avoid chlorine, bleach and abrasive cleaners, store each piece separately so diamonds don’t scratch other jewelry, and have the setting checked once a year. Our full guide: <a href=\"/blogs/news/how-to-care-for-your-diamond-jewelry\">How to Care for Your Diamond Jewelry</a>.</p>"
+          }
+        },
+        "question_appraisal": {
+          "type": "question",
+          "settings": {
+            "question": "<strong>Can I get an appraisal for insurance?</strong>",
+            "answer": "<p>Yes. We can provide a written appraisal for any piece purchased from us, stating its characteristics and value for insurance purposes. For loose diamonds that are already GIA certified, a complimentary appraisal from a third-party gemological laboratory is available upon request. We recommend updating your appraisal every few years.</p>"
           }
         }
       },
@@ -234,7 +291,15 @@
         "question_kjE6Wa",
         "question_iLLR6h",
         "question_YiKkKi",
-        "question_L7bdaJ"
+        "question_L7bdaJ",
+        "category_service",
+        "question_warr",
+        "question_guar",
+        "question_custom",
+        "question_consult",
+        "question_ringsize",
+        "question_care",
+        "question_appraisal"
       ],
       "settings": {
         "color_scheme": "",
